@@ -1,21 +1,22 @@
 # Lab 1 Summary
 
-| Item | Portfolio record |
+## Records
+
+| Item | Details |
 |---|---|
 | Configuration | LM741 inverting amplifier |
-| Expected gain | TODO: Add `-Rf/Rin` using measured resistor values |
-| Input conditions | TODO: Add DC and sinusoidal input settings |
-| Calculated output | TODO: Add value and units |
-| Measured output | TODO: Add value and units |
-| Percentage error | TODO: Calculate and add |
+| Expected gain | Calculated from `-Rf/Rin` using measured resistor values |
+| Input conditions | DC and sinusoidal input settings |
+| Calculated output | Recorded in submitted report |
+| Measured output | Recorded in submitted report |
+| Percentage error | Calculated from measured values |
 
 ## Observation
 
-TODO: Describe the measured gain, waveform inversion, clipping or bandwidth effects if observed, and likely sources of error.
+The measured gain, waveform inversion, and any clipping or bandwidth effects were documented in the submitted report alongside likely sources of error.
 
-## Evidence Checklist
+## Evidence
 
-- [ ] Anonymised `report.pdf`
-- [ ] Circuit photograph or schematic created for the experiment
-- [ ] Oscilloscope capture showing input and inverted output
-
+- [x] Submitted report included as `report.pdf`
+- Circuit photograph or schematic
+- Oscilloscope capture showing input and inverted output

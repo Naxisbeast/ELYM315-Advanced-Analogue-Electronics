@@ -44,4 +44,6 @@
   - Lab 5 Oral: **20/20**
   - Lab 5 Report: **98%**
 
-<!-- TODO: Add links to selected MATLAB plots and anonymised oscilloscope evidence after export. -->
+---
+
+*Links to selected MATLAB plots and anonymised oscilloscope evidence can be added after export.*

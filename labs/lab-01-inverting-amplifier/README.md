@@ -31,4 +31,6 @@ This lab helped connect op-amp theory to real measurements. It showed how resist
 
 The full submitted report is included as `report.pdf`. It contains the detailed calculations, measurements, discussion, results, and conclusion for this work.
 
-<!-- TODO: Add measured resistor values, input/output amplitudes, percentage error, and an oscilloscope screenshot. -->
+---
+
+*Measured resistor values, input/output amplitudes, percentage error, and oscilloscope evidence are recorded in the submitted report.*

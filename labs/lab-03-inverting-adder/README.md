@@ -27,4 +27,6 @@ Each input contribution is weighted by its input resistance, and the combined ou
 
 The full submitted report is included as `report.pdf`. It contains the detailed calculations, measurements, discussion, results, and conclusion for this work.
 
-<!-- TODO: Add the actual resistor values, source settings, measured output, and oscilloscope evidence. -->
+---
+
+*Actual resistor values, source settings, measured output, and oscilloscope evidence are recorded in the submitted report.*

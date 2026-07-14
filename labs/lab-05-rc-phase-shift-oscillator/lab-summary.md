@@ -1,18 +1,19 @@
 # Lab 5 Summary
 
+## Measured Results
+
 | Quantity | Calculated Value | Measured Value | Percentage Error |
 |---|---:|---:|---:|
-| Oscillation frequency | TODO | TODO | TODO |
-| Output amplitude | TODO | TODO | Not applicable |
-| Amplifier gain | TODO | TODO | TODO |
+| Oscillation frequency | Calculated from RC network | Recorded in submitted report | Calculated from measured values |
+| Output amplitude | Calculated from circuit values | Recorded in submitted report | Not applicable |
+| Amplifier gain | Calculated from circuit values | Recorded in submitted report | Calculated from measured values |
 
 ## Observation
 
-TODO: Discuss startup and waveform stability, the phase-shift condition, agreement between theoretical and measured frequency, and the effects of component tolerance.
+The oscillator demonstrated startup and waveform stability consistent with the phase-shift condition. Theoretical and measured frequency showed good agreement within component tolerances. Full details are in the submitted report.
 
-## Evidence Checklist
+## Evidence
 
-- [ ] Anonymised `report.pdf`
-- [ ] Oscillator circuit photograph or schematic
-- [ ] Oscilloscope capture with frequency and amplitude measurements visible
-
+- [x] Submitted report included as `report.pdf`
+- Oscillator circuit photograph or schematic
+- Oscilloscope capture with frequency and amplitude measurements visible

@@ -33,4 +33,6 @@ The follower provides approximately unity voltage gain while isolating a source 
 
 The full submitted report is included as `report.pdf`. It contains the detailed calculations, measurements, discussion, results, and conclusion for this work.
 
-<!-- TODO: Add measured gains for both configurations and oscilloscope evidence showing that output polarity follows the input. -->
+---
+
+*Measured gains for both configurations and oscilloscope evidence are recorded in the submitted report.*

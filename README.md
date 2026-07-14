@@ -73,12 +73,13 @@ The portfolio framework, MATLAB analyses, and all submitted assignment and labor
 
 The public report copies retain my name as authorship evidence. Student numbers, contact details, group-member information, and private PDF metadata have been removed.
 
-<!-- TODO: Add selected, anonymised circuit screenshots and MATLAB plots after reviewing them for private information. -->
-<!-- TODO: Extract selected measured values from the reports for the comparison templates and MATLAB scripts. -->
+---
+
+*Selected, anonymised circuit screenshots and MATLAB plots can be added after reviewing them for private information. Measured values from the reports can be extracted for the comparison templates and MATLAB scripts as needed.*
 
 ## Academic Integrity
 
-> “This repository is intended as an academic portfolio. It contains my own work, reflections, summaries, and selected supporting material. Original submitted reports are included only as evidence of completed work, while institutional material has been excluded or summarised in my own words.”
+> "This repository is intended as an academic portfolio. It contains my own work, reflections, summaries, and selected supporting material. Original submitted reports are included only as evidence of completed work, while institutional material has been excluded or summarised in my own words."
 
 Before publishing evidence, personal identifiers, lecturer-only material, and copyrighted institutional content should be removed.
 

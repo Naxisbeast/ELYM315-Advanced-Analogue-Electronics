@@ -20,4 +20,6 @@ The exact transfer equation depends on the input resistor network and the closed
 
 The full submitted report is included as `report.pdf`. It contains the detailed calculations, measurements, discussion, results, and conclusion for this work.
 
-<!-- TODO: Add the circuit-specific transfer equation, resistor values, measured output, and waveform evidence. -->
+---
+
+*The circuit-specific transfer equation, resistor values, measured output, and waveform evidence are recorded in the submitted report.*

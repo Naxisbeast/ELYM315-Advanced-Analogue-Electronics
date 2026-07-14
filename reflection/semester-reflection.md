@@ -10,4 +10,6 @@ The RC phase-shift oscillator was a highlight because it brought several module 
 
 Overall, the module improved my feedback analysis, understanding of op-amp circuit behaviour, measured-versus-calculated comparisons, oscillator analysis, MATLAB-supported circuit calculations, and technical report writing. It also strengthened both my circuit intuition and my discipline when recording measurements. A key area for continued development is presenting uncertainty and error more systematically so that future comparisons between calculated and measured values are even more informative.
 
-<!-- TODO: Add one specific circuit-building or measurement challenge from my laboratory notes. -->
+---
+
+*A specific circuit-building or measurement challenge from my laboratory notes can be added to provide additional context.*

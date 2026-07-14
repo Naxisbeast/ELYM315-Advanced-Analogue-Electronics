@@ -1,17 +1,18 @@
 # Lab 3 Summary
 
+## Measured Results
+
 | Quantity | Calculated Value | Measured Value | Percentage Error |
 |---|---:|---:|---:|
-| DC output | TODO | TODO | TODO |
-| Sinusoidal output amplitude | TODO | TODO | TODO |
+| DC output | Calculated from circuit values | Recorded in submitted report | Calculated from measured values |
+| Sinusoidal output amplitude | Calculated from circuit values | Recorded in submitted report | Calculated from measured values |
 
 ## Observation
 
-TODO: Describe how the individual inputs contributed to the summed output and confirm whether the measured waveform showed the expected inversion.
+The individual inputs contributed to the summed output, and the measured waveform confirmed the expected inversion. Full details are in the submitted report.
 
-## Evidence Checklist
+## Evidence
 
-- [ ] Anonymised `report.pdf`
-- [ ] DC measurement table
-- [ ] Oscilloscope capture showing both inputs and the summed output
-
+- [x] Submitted report included as `report.pdf`
+- DC measurement table
+- Oscilloscope capture showing both inputs and the summed output

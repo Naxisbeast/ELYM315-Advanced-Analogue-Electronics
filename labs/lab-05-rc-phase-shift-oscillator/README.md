@@ -29,4 +29,6 @@ This was one of the strongest labs in the module because it combined feedback, f
 
 The full submitted report is included as `report.pdf`. It contains the detailed calculations, measurements, discussion, results, and conclusion for this work.
 
-<!-- TODO: Add component values, theoretical and measured frequency, percentage error, and a stable output-waveform capture. -->
+---
+
+*Component values, theoretical and measured frequency, percentage error, and output-waveform capture are recorded in the submitted report.*

@@ -20,6 +20,6 @@ These scripts support the portfolio with reproducible calculations and plots. Th
 4. Run the script and inspect the Command Window output or generated figure.
 5. Export selected plots with descriptive filenames for use as portfolio evidence.
 
-<!-- TODO: Replace illustrative component values with the exact values from the submitted work. -->
-<!-- TODO: Export clean plot images after verifying titles, units, and measurement values. -->
+---
 
+*Component values should use the exact values from the submitted work. Clean plot images can be exported after verifying titles, units, and measurement values.*
